@@ -15,17 +15,15 @@ This project was built as part of my frontend development learning journey. The 
 - Footer with useful links
 ## Screenshots
 
-### Homepage
-![Netflix Clone Homepage](screenshots/homepage.png)
+## Preview
 
-### Trending Now
-![Trending Now](screenshots/trending.png)
+![Netflix Clone](screenshots/homepage.png)
 
-### More Reasons to Join
-![More Reasons to Join](screenshots/features.png)
+![Netflix Clone](screenshots/trending.png)
 
-### Email Registration and Footer
-![Email Registration and Footer](screenshots/aboutinfo.png)
+![Netflix Clone](screenshots/features.png)
+
+![Netflix Clone](screenshots/aboutinfo.png)
 
 ## Technologies Used
 
