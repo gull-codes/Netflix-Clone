@@ -13,6 +13,19 @@ This project was built as part of my frontend development learning journey. The 
 - More Reasons to Join section
 - Email registration section
 - Footer with useful links
+## Screenshots
+
+### Homepage
+![Netflix Clone Homepage](screenshots/homepage.png)
+
+### Trending Now
+![Trending Now](screenshots/trending.png)
+
+### More Reasons to Join
+![More Reasons to Join](screenshots/features.png)
+
+### Email Registration and Footer
+![Email Registration and Footer](screenshots/aboutinfo.png)
 
 ## Technologies Used
 
