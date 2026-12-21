@@ -13,7 +13,6 @@ This project was built as part of my frontend development learning journey. The 
 - More Reasons to Join section
 - Email registration section
 - Footer with useful links
-## Screenshots
 
 ## Preview
 
