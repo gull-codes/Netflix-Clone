@@ -17,13 +17,9 @@ This project was built as part of my frontend development learning journey. The 
 
 ## Preview
 
-![Netflix Clone](screenshots/homepage.png)
+![Netflix Clone Homepage](screenshots/homepage.png)
 
-![Netflix Clone](screenshots/trending.png)
-
-![Netflix Clone](screenshots/features.png)
-
-![Netflix Clone](screenshots/aboutinfo.png)
+![Netflix Clone Features](screenshots/features.png)
 
 ## Technologies Used
 
